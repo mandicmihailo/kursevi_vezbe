@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<root>
+	<item name ="development">
+		<items>
+			<item name="project1">
+				<items>
+					<item name="pf1f1.txt" size="1000" />
+					<item name="pf1f2.txt" size="2000" />
+					<item name="sub-dir">
+						<items>
+							<item name="pf1f3.txt" size="4100" />
+							<item name="pf1f4.txt" size="5100" />
+						</items>
+					</item>
+				</items>
+			</item>
+			<item name="project2">
+				<items>
+					<item name="pf2f1.txt" size="6100" />
+					<item name="pf2f2.txt" size="7100" />
+				</items>
+			</item>
+		</items>
+	</item>
+</root>
